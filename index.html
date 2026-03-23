@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liderança Proativa</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: white;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+header h1 {
+  font-size: 40px;
+  color: #38bdf8;
+}
+
+header p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* BOTÃO */
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #38bdf8;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: #0ea5e9;
+}
+
+/* SEÇÕES */
+section {
+  margin: 20px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+  transform: translateY(50px);
+  opacity: 0;
+  transition: all 0.8s ease;
+}
+
+section.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background: #020617;
+  opacity: 0.7;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>LIDERANÇA PROATIVA</h1>
+  <p>Uma chapa feita para agir, ouvir e transformar!</p>
+  <button class="btn" onclick="votar()">VOTAR NA CHAPA</button>
+</header>
+
+<section>
+<h2>💼 Projeto Futuro</h2>
+<ul>
+<li>Oficina de currículo</li>
+<li>Simulação de entrevistas</li>
+<li>Participação de profissionais</li>
+<li>Orientação sobre mercado de trabalho</li>
+<li>Divulgação de vagas</li>
+</ul>
+</section>
+
+<section>
+<h2>🌙 Ensino Noturno</h2>
+<ul>
+<li>Resumos para quem perde aula</li>
+<li>Materiais organizados</li>
+<li>Flexibilização de prazos</li>
+<li>Mural de empregos</li>
+<li>Intervalo mais acolhedor</li>
+</ul>
+</section>
+
+<section>
+<h2>📖 Educação</h2>
+<ul>
+<li>Plataforma de estudos</li>
+<li>Monitoria entre alunos</li>
+<li>Semana de revisão</li>
+<li>Simulados estilo ENEM</li>
+<li>Aulas mais interativas</li>
+</ul>
+</section>
+
+<section>
+<h2>🧒 Lazer e Integração</h2>
+<ul>
+<li>Brincadeiras antigas</li>
+<li>Queimada, cabo de guerra, corrida de saco</li>
+<li>Gincanas entre salas</li>
+<li>Cada sala com sua cor de roupa</li>
+</ul>
+</section>
+
+<section>
+<h2>🏐 Esporte</h2>
+<ul>
+<li>Interclasse de futsal</li>
+<li>Interclasse de vôlei</li>
+</ul>
+</section>
+
+<section>
+<h2>🧼 Higiene e Estrutura</h2>
+<ul>
+<li>Melhorias nos banheiros</li>
+<li>Pintura dos espaços</li>
+<li>Sabonete, papel e absorventes</li>
+<li>Campanhas de conscientização</li>
+</ul>
+</section>
+
+<section>
+<h2>🎬 Cinema na Escola</h2>
+<ul>
+<li>Sessões a cada bimestre</li>
+<li>Filmes por votação</li>
+<li>Pipoca e bebida</li>
+</ul>
+</section>
+
+<section>
+<h2>🔄 Banco de Trocas</h2>
+<ul>
+<li>Troca de livros</li>
+<li>Troca de jogos</li>
+</ul>
+</section>
+
+<section>
+<h2>📢 Participação</h2>
+<ul>
+<li>Caixa de sugestões</li>
+<li>Divulgação de avisos</li>
+<li>Comunicação ativa</li>
+</ul>
+</section>
+
+<footer>
+<p>Liderança Proativa • Sua voz dentro da escola</p>
+</footer>
+
+<script>
+// ANIMAÇÃO AO ROLAR
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      sec.classList.add("show");
+    }
+  });
+});
+
+// BOTÃO DE VOTO
+function votar(){
+  alert("Obrigado pelo apoio! 💙 Liderança Proativa!");
+}
+</script>
+
+</body>
+</html>
